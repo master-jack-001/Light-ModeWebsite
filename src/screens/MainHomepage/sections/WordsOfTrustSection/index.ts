@@ -1,0 +1,1 @@
+export { WordsOfTrustSection } from "./WordsOfTrustSection";
